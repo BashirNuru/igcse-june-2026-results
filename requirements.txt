@@ -1,0 +1,5 @@
+pandas>=2.0
+matplotlib>=3.7
+jupyter>=1.0
+nbconvert>=7.0
+# Also needs the poppler `pdftotext` command (apt install poppler-utils / brew install poppler)

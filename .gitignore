@@ -1,0 +1,7 @@
+# Cambridge's PDF is their copyright; download it yourself (see data/raw/README.md)
+data/raw/*.pdf
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.DS_Store

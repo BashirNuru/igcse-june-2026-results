@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it and the original Cambridge International results statistics."
+title: "Cambridge IGCSE June 2026 results: a data project"
+authors:
+  - family-names: Nuru
+    given-names: Bashir
+license: MIT
+date-released: 2026-12-12
